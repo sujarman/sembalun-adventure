@@ -53,7 +53,14 @@ export default function Home() {
   return (
     <main>
       <nav className="navbar">
-        <h2>SEMBA​LUN ADVENTURE</h2>
+  <div className="brand">
+    <img
+      src="/images/logo.png"
+      alt="Sembalun Adventure Logo"
+      className="brand-logo"
+    />
+    <h2>SEMBALUN ADVENTURE</h2>
+  </div>
         <div>
           <a href="#home">{language === "en" ? "Home" : "Beranda"}</a>
           <a href="#destinations">

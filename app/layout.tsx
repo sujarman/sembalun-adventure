@@ -14,6 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+    icons: {
+    icon: "/icon.png",
+  },
   title: "Sembalun Adventure | Rinjani Trekking & Lombok Tours",
   description:
     "Discover Mount Rinjani trekking, Sembalun hiking, and authentic village tours with local guides in Lombok, Indonesia.",
