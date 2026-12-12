@@ -587,3 +587,86 @@ footer a:hover {
     height: 48px;
   }
 }
+
+/* PHOTO GALLERY */
+
+.gallery-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 24px;
+}
+
+.gallery-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.gallery-heading h1 {
+  color: var(--green);
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.gallery-heading p {
+  color: #666;
+  font-size: 16px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f5f5f5;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .gallery-item img {
+    height: 180px;
+  }
+
+  .gallery-heading h1 {
+    font-size: 28px;
+  }
+}
+/* INSTAGRAM LINK */
+
+.instagram-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #b18a4a;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.instagram-link a:hover {
+  color: #d62976;
+}
+
+.instagram-link svg {
+  color: #d62976;
+  flex-shrink: 0;
+}

@@ -53,14 +53,7 @@ export default function Home() {
   return (
     <main>
       <nav className="navbar">
-  <div className="brand">
-    <img
-      src="/images/logo.png"
-      alt="Sembalun Adventure Logo"
-      className="brand-logo"
-    />
-    <h2>SEMBALUN ADVENTURE</h2>
-  </div>
+        <h2>SEMBA​LUN ADVENTURE</h2>
         <div>
           <a href="#home">{language === "en" ? "Home" : "Beranda"}</a>
           <a href="#destinations">
@@ -71,6 +64,9 @@ export default function Home() {
 </a>
           <a href="#contact">
   {language === "en" ? "Contact" : "Kontak"}
+</a>
+<a href="/gallery">
+  Gallery
 </a>
           <button
   className="nav-button"
@@ -259,6 +255,31 @@ export default function Home() {
       WhatsApp 2
     </a>
   </p>
+
+<p className="instagram-link">
+  <a
+    href="https://www.instagram.com/sembalun_local_guide_17/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Follow Sembalun Adventure on Instagram"
+  >
+    <svg
+      width="22"
+      height="22"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" />
+    </svg>
+    Instagram
+  </a>
+</p>
 
   <p>© 2026 Sembalun Adventure. All rights reserved.</p>
 </footer>
