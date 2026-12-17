@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import GuestReviews from "./components/GuestReviews";
 const destinations = [
   {
     name: "Mount Rinjani",
@@ -217,7 +218,7 @@ export default function Home() {
       : "Temukan keindahan alam dan budaya Sembalun bersama Sembalun Adventure."}
   </span>
 </section>
-
+      <GuestReviews />
       <footer id="contact">
   <h2>SEMBALUN ADVENTURE</h2>
   <p>
