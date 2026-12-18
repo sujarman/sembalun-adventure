@@ -1,9 +1,10 @@
+
 export default function StructuredData() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Sembalun Adventure",
-    alternateName: "Sembalun Adventure Lombok",
+    name: "Sembalun Adventure Lombok",
+    alternateName: "Sembalun Adventure",
     url: "https://sembalun-adventure.vercel.app",
   };
 
